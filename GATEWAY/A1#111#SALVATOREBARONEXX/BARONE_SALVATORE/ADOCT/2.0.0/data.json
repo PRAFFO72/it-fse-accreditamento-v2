@@ -1,0 +1,41 @@
+{
+  "appVendor": "BARONE SALVATORE",
+  "appID": "ADOCT",
+  "appVersion": "2.0.0",
+  "results": [
+    {
+      "id": 448,
+      "ts": "2026-11-30T21:34:04Z",
+      "traceId": "0751f084719a20bf2249f6697f8a58d7",
+      "workflowInstanceId": "2.16.840.1.113883.2.9.2.190.4.4.fa39aafa86924519850001f343a67b9744ff0123d8676a9836ee31081ecf5b48.8c8f886534^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+    },
+    {
+      "id": 449,
+      "ts": "2026-11-30T21:37:32Z",
+      "traceId": "306ef38bde90938d9e40397590151635",
+      "workflowInstanceId": "2.16.840.1.113883.2.9.2.190.4.4.8317b63d04b5a2d2082984626416aca43d4838a50a7bf290d1d60f89bde8dd45.e6eb0a64e8^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+    },
+    {
+      "id": 168,
+      "ts": "2026-11-30T21:39:39Z",
+      "traceId": "38c85c2a9b7d1d061b817ecbed5e64a2",
+      "workflowInstanceId": "2.16.840.1.113883.2.9.2.190.4.4.6801cbea0dbbdac2480fe78d5539fba5f9a871111bdf7b00d4b186a829b85b9c.e5dcc2c4ad^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+    },
+    {
+      "id": 461,
+      "ts": "2026-11-30T21:40:41Z",
+      "traceId": "7340eb96fc6c874803668eed49478f62",
+      "workflowInstanceId": "2.16.840.1.113883.2.9.2.190.4.4.bedfa60b5492c90a262233e8381f9448a768fb4a014755761fd5389ccfd668e6.d503ca8bd2^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+    },
+    {
+      "id": 32,
+      "ts": "2026-11-30T21:41:28Z",
+      "traceId": "3412ef6209d880d7572bd294475841de"
+    },
+    {
+      "id": 40,
+      "ts": "2026-11-30T21:41:48Z",
+      "traceId": "f6569731a6c0135b79234d6c85d7725c"
+    }
+  ]
+}
